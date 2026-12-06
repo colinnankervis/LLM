@@ -1,0 +1,99 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+.env
+venv/
+
+# ---- misc ----
+*.log
+*.tmp
+*.zip
+*.tar.gz
+
+# ---- Lisp ----
+*.fasl
+*.ufsl
+*.dfsl
+*.pfsl
+*.sbcl
+*.dxl
+*.dx32
+*.dx64
+*.lisp-warnings
+*.clisp
+*.mem
+*.system
+*.core
+*.out
+
+# ---- C / C++ ----
+# Compiled object files, shared libraries, executables
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Static & shared libraries, linkers
+*.lo
+*.la
+
+# C/C++ build directories (customize for your build system)
+build/
+bin/
+dist/
+
+# ---- General ----
+# Editor backup/temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+.#*
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# ---- IDEs ----
+# Visual Studio Code
+.vscode/
+# CLion
+.idea/
+# Emacs
+*.elc
+
+# --- SBCL ---
+*.fasl
+*.core
+*.sbclrc
+*.sbcl-output
+*.lisp-warnings
+.sbcl/
+output/
+bin/
+*.tmp
+
+# --- CFFI ---
+# CFFI often generates shared libraries, object files, and occasionally C source wrappers:
+*.so
+*.dll
+*.dylib
+*.cffi*
+*.c
+*.o
+*.obj
+*.lib
+*.a
+*.la
+
